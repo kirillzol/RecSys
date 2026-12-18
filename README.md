@@ -1,27 +1,9 @@
-# Рекомендации музыкальных товаров
+# Домашние задания по рекомендательным системам
 
 Золотарёв Кирилл Алексеевич
 
-## Датасет
+- [HW1 — рекомендации музыкальных товаров](hw1/README.md): Item-kNN, iALS, EASE, FM и ALS с кастомным таргетом.
+- [HW2 — рекомендательный пайплайн Дзена](hw2/experiments.ipynb): LightGCN и текстовые i2i, фильтр релевантности, градиентный бустинг аттрактивности, сравнение на отложенных оценках.
 
-Выбран **Amazon Review Data (2018), Musical Instruments, 5-core**.
-[Первоисточник](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon_v2/).
-
-## Получение данных
-
-Скачайте с первоисточника 5-core для Musical Instruments и metadata той же категории.
-Опубликованные ссылки:
-
-- [Отзывы Musical_Instruments_5.json.gz](https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/categoryFilesSmall/Musical_Instruments_5.json.gz)
-- [Метаданные meta_Musical_Instruments.json.gz](https://mcauleylab.ucsd.edu/public_datasets/data/amazon_v2/metaFiles2/meta_Musical_Instruments.json.gz)
-
-## Запуск
-
-Из корня этого репозитория:
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m jupyterlab experiments.ipynb
-```
+Инструкции по данным и запуску второго задания — в [hw2/DATA.md](hw2/DATA.md).
+Ноутбуки запускаются из директории соответствующего задания.
